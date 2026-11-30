@@ -574,17 +574,10 @@
         if (!form || !input || !button || !result) return;
 
         let identityMap = {};
-        const identityReady = fetch("vault_grants.json")
-          .then(function (response) {
-            if (!response.ok) return {};
-            return response.json();
-          })
-          .then(function (data) {
-            identityMap = (data && data.members) || {};
-          })
-          .catch(function () {
-            identityMap = {};
-          });
+        /* vault_grants.json fetch removed 30 Nov 2026 — the file was moved to the private
+           zone (never served publicly, 404 on every load) and this fetch failed open into an
+           empty map on every page view. The airlock's real gate is the WEBHOOK POST below,
+           which returns the patron record server-side; this was only a secondary filter. */
 
         result.addEventListener("click", function (event) {
           const unlock = event.target.closest("[data-unlock]");
@@ -776,7 +769,6 @@
           button.disabled = true;
           button.textContent = "OPENING THE SANCTUARY...";
           if (window.RealmVaults) window.RealmVaults.reset();
-          await identityReady;
 
           try {
             const response = await fetch(WEBHOOK, {
@@ -1096,7 +1088,7 @@
           });
         }
 
-        fetch("vault_catalog.json?v=feed-227")
+        fetch("vault_catalog.json?v=feed-228")
           .then(function (response) {
             if (!response.ok) throw new Error("catalog " + response.status);
             return response.json();
