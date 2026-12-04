@@ -994,7 +994,7 @@
   {
    "id": 142,
    "file_name": "again01.mp4",
-   "title": "AGAIN? \u2014 Same Time Tomorrow",
+   "title": "AGAIN? — Same Time Tomorrow",
    "bytes": 27425761,
    "cdn_url": "https://media.therealmsofchaos.com/episodes/core/again01.mp4",
    "series_id": "AGAIN",
@@ -1006,16 +1006,23 @@
   {
    "id": "143",
    "file_name": "142_LOADED_DECK_01.mp4",
-   "title": "Loaded Deck 01 \u2014 Pick A",
+   "title": "Loaded Deck 01 — Pick A",
    "cdn_url": "https://media.therealmsofchaos.com/episodes/core/142_LOADED_DECK_01.mp4",
    "bytes": "18766616"
   },
   {
    "id": "144",
    "file_name": "again02.mp4",
-   "title": "AGAIN? \u2014 Don't Shower",
+   "title": "AGAIN? — Don't Shower",
    "cdn_url": "https://media.therealmsofchaos.com/episodes/core/again02.mp4",
    "bytes": "36450283"
+  },
+  {
+   "id": "145",
+   "file_name": "145_MY_MIND_BROKE.mp4",
+   "title": "MY MIND BROKE",
+   "cdn_url": "https://media.therealmsofchaos.com/episodes/core/145_MY_MIND_BROKE.mp4",
+   "bytes": "107959213"
   }
  ],
  "elite": [
