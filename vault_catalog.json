@@ -1,6 +1,6 @@
 {
  "cdn_base": "https://media.therealmsofchaos.com",
- "generated_at": "2026-12-08T18:29:53Z",
+ "generated_at": "2026-12-10T16:36:07Z",
  "core": [
   {
    "id": "001",
@@ -1030,6 +1030,13 @@
    "title": "GOON ROULETTE — Vol. 1",
    "cdn_url": "https://media.therealmsofchaos.com/episodes/core/146_GOONROULETTE.mp4",
    "bytes": "144837221"
+  },
+  {
+   "id": "147",
+   "file_name": "148_GOONROULETTE_V2_CALENDAR.mp4",
+   "title": "GOON ROULETTE — Vol. 2",
+   "cdn_url": "https://media.therealmsofchaos.com/episodes/core/148_GOONROULETTE_V2_CALENDAR.mp4",
+   "bytes": "144861653"
   }
  ],
  "elite": [
