@@ -1,6 +1,6 @@
 {
  "cdn_base": "https://media.therealmsofchaos.com",
- "generated_at": "2026-12-10T16:36:07Z",
+ "generated_at": "2026-12-12T02:27:43Z",
  "core": [
   {
    "id": "001",
@@ -1634,6 +1634,13 @@
    "title": "My Mind Broke — Part 1",
    "cdn_url": "https://media.therealmsofchaos.com/episodes/elite/085_MYMIND_600_ELITE.mp4",
    "bytes": 501047581
+  },
+  {
+   "id": "086",
+   "file_name": "086_EDGE_656_ELITE.mp4",
+   "title": "My Mind Broke — Part 2",
+   "cdn_url": "https://media.therealmsofchaos.com/episodes/elite/086_EDGE_656_ELITE.mp4",
+   "bytes": 548887410
   }
  ]
 }
