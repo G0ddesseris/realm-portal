@@ -1,6 +1,6 @@
 {
  "cdn_base": "https://media.therealmsofchaos.com",
- "generated_at": "2026-12-12T02:27:43Z",
+ "generated_at": "2026-12-14T01:16:07Z",
  "core": [
   {
    "id": "001",
@@ -1037,6 +1037,20 @@
    "title": "GOON ROULETTE — Vol. 2",
    "cdn_url": "https://media.therealmsofchaos.com/episodes/core/148_GOONROULETTE_V2_CALENDAR.mp4",
    "bytes": "144861653"
+  },
+  {
+   "id": "149",
+   "file_name": "149_GOONROULETTE_V3_CONFESSION.mp4",
+   "title": "GOONROULETTE V3 CONFESSION",
+   "cdn_url": "https://media.therealmsofchaos.com/episodes/core/149_GOONROULETTE_V3_CONFESSION.mp4",
+   "bytes": "144808015"
+  },
+  {
+   "id": "150",
+   "file_name": "150_GOONROULETTE_V4_WORSHIP.mp4",
+   "title": "GOONROULETTE V4 WORSHIP",
+   "cdn_url": "https://media.therealmsofchaos.com/episodes/core/150_GOONROULETTE_V4_WORSHIP.mp4",
+   "bytes": "144886323"
   }
  ],
  "elite": [
@@ -1641,6 +1655,13 @@
    "title": "My Mind Broke — Part 2",
    "cdn_url": "https://media.therealmsofchaos.com/episodes/elite/086_EDGE_656_ELITE.mp4",
    "bytes": 548887410
+  },
+  {
+   "id": "087",
+   "file_name": "CONDITIONING_VOL1_BBC_PROTOCOL_406_ELITE.mp4",
+   "title": "CONDITIONING — BBC PROTOCOL",
+   "cdn_url": "https://media.therealmsofchaos.com/episodes/elite/CONDITIONING_VOL1_BBC_PROTOCOL_406_ELITE.mp4",
+   "bytes": "109666741"
   }
  ]
 }
