@@ -1,6 +1,6 @@
 {
  "cdn_base": "https://media.therealmsofchaos.com",
- "generated_at": "2026-12-24T00:55:40Z",
+ "generated_at": "2026-12-24T00:58:36Z",
  "core": [
   {
    "id": "001",
@@ -1051,6 +1051,13 @@
    "title": "GOONROULETTE V4 WORSHIP",
    "cdn_url": "https://media.therealmsofchaos.com/episodes/core/150_GOONROULETTE_V4_WORSHIP.mp4",
    "bytes": "144886323"
+  },
+  {
+   "id": "151",
+   "file_name": "COLD_DECK_060.mp4",
+   "title": "Cold Deck",
+   "cdn_url": "https://media.therealmsofchaos.com/episodes/core/COLD_DECK_060.mp4",
+   "bytes": 19043207
   }
  ],
  "elite": [
@@ -1662,13 +1669,6 @@
    "title": "CONDITIONING — BBC PROTOCOL",
    "cdn_url": "https://media.therealmsofchaos.com/episodes/elite/CONDITIONING_VOL1_BBC_PROTOCOL_406_ELITE.mp4",
    "bytes": "109666741"
-  },
-  {
-   "id": "088",
-   "file_name": "COLD_DECK_060_ELITE.mp4",
-   "title": "Cold Deck",
-   "cdn_url": "https://media.therealmsofchaos.com/episodes/elite/COLD_DECK_060_ELITE.mp4",
-   "bytes": 19043207
   }
  ]
 }
