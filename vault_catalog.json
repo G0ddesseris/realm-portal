@@ -1,6 +1,6 @@
 {
  "cdn_base": "https://media.therealmsofchaos.com",
- "generated_at": "2026-12-24T00:58:36Z",
+ "generated_at": "2026-12-27T00:00:35Z",
  "core": [
   {
    "id": "001",
@@ -1058,6 +1058,13 @@
    "title": "Cold Deck",
    "cdn_url": "https://media.therealmsofchaos.com/episodes/core/COLD_DECK_060.mp4",
    "bytes": 19043207
+  },
+  {
+   "id": "152",
+   "file_name": "151_CD_EP01.mp4",
+   "title": "Cold Deck · Open",
+   "cdn_url": "https://media.therealmsofchaos.com/episodes/core/151_CD_EP01.mp4",
+   "bytes": "19537031"
   }
  ],
  "elite": [
