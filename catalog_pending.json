@@ -2,20 +2,6 @@
  "_note": "rows uploaded to the CDN but NOT yet member-visible. append to vault_catalog.json on the release day, then push. keeps the held-back piece out of a future deploy.",
  "pending": [
   {
-   "id": 153,
-   "file_name": "152_CD_EP02.mp4",
-   "title": "Cold Deck · Watch",
-   "bytes": 19631350,
-   "cdn_url": "https://media.therealmsofchaos.com/episodes/core/152_CD_EP02.mp4",
-   "series_id": "COLD_DECK",
-   "series_name": "Cold Deck",
-   "series_ep": 2,
-   "series_status": "active",
-   "series_tier": "core",
-   "release": "2026-12-28",
-   "reason": "deck 03 WATCH — Monday release"
-  },
-  {
    "id": 154,
    "file_name": "153_CD_EP03.mp4",
    "title": "Cold Deck · Cum",
