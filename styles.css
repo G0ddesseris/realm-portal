@@ -483,18 +483,6 @@ h3,
   letter-spacing: 0.03em;
 }
 
-.card__price {
-  margin: 0 0 1rem;
-  font-family: var(--font-display);
-  font-size: 1.7rem;
-  color: var(--text);
-}
-
-.card__price span {
-  font-size: 0.85rem;
-  color: var(--muted);
-}
-
 .card__copy {
   margin: 0 0 1.4rem;
   color: var(--muted);
