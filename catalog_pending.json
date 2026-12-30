@@ -2,18 +2,60 @@
  "_note": "rows uploaded to the CDN but NOT yet member-visible. append to vault_catalog.json on the release day, then push. keeps the held-back piece out of a future deploy.",
  "pending": [
   {
-   "id": 154,
-   "file_name": "153_CD_EP03.mp4",
-   "title": "Cold Deck · Cum",
-   "bytes": 15013643,
-   "cdn_url": "https://media.therealmsofchaos.com/episodes/core/153_CD_EP03.mp4",
-   "series_id": "COLD_DECK",
-   "series_name": "Cold Deck",
-   "series_ep": 3,
+   "id": 155,
+   "file_name": "155_GOONROULETTE_V5_FEMBOY.mp4",
+   "title": "GOONROULETTE V5 FEMBOY",
+   "bytes": 144469081,
+   "cdn_url": "https://media.therealmsofchaos.com/episodes/core/155_GOONROULETTE_V5_FEMBOY.mp4",
+   "series_id": "GOON_ROULETTE",
+   "series_name": "GOON ROULETTE",
+   "series_ep": 5,
    "series_status": "active",
    "series_tier": "core",
-   "release": "2026-12-29",
-   "reason": "deck 05 CREAMPIE (watch part two) — Tuesday release"
+   "release": "2026-12-30",
+   "reason": "GOON ROULETTE V5 FEMBOY — flipbook roulette vol 1 — one per day, 16:00 ticker (1 of 4)"
+  },
+  {
+   "id": 156,
+   "file_name": "156_GOONROULETTE_V6_SISSY_PAWG.mp4",
+   "title": "GOONROULETTE V6 SISSY PAWG",
+   "bytes": 144482829,
+   "cdn_url": "https://media.therealmsofchaos.com/episodes/core/156_GOONROULETTE_V6_SISSY_PAWG.mp4",
+   "series_id": "GOON_ROULETTE",
+   "series_name": "GOON ROULETTE",
+   "series_ep": 6,
+   "series_status": "active",
+   "series_tier": "core",
+   "release": "2026-12-31",
+   "reason": "GOON ROULETTE V6 SISSY PAWG — flipbook roulette vol 2 — one per day, 16:00 ticker (2 of 4)"
+  },
+  {
+   "id": 157,
+   "file_name": "157_GOONROULETTE_V7_CHASTITY.mp4",
+   "title": "GOONROULETTE V7 CHASTITY",
+   "bytes": 144361805,
+   "cdn_url": "https://media.therealmsofchaos.com/episodes/core/157_GOONROULETTE_V7_CHASTITY.mp4",
+   "series_id": "GOON_ROULETTE",
+   "series_name": "GOON ROULETTE",
+   "series_ep": 7,
+   "series_status": "active",
+   "series_tier": "core",
+   "release": "2027-01-01",
+   "reason": "GOON ROULETTE V7 CHASTITY — flipbook roulette vol 3 — one per day, 16:00 ticker (3 of 4)"
+  },
+  {
+   "id": 158,
+   "file_name": "158_GOONROULETTE_V8_COSPLAY_TRANS.mp4",
+   "title": "GOONROULETTE V8 COSPLAY TRANS",
+   "bytes": 144304595,
+   "cdn_url": "https://media.therealmsofchaos.com/episodes/core/158_GOONROULETTE_V8_COSPLAY_TRANS.mp4",
+   "series_id": "GOON_ROULETTE",
+   "series_name": "GOON ROULETTE",
+   "series_ep": 8,
+   "series_status": "active",
+   "series_tier": "core",
+   "release": "2027-01-02",
+   "reason": "GOON ROULETTE V8 COSPLAY TRANS — flipbook roulette vol 4 — one per day, 16:00 ticker (4 of 4)"
   }
  ]
 }
