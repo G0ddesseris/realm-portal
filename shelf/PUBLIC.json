@@ -1,0 +1,9 @@
+{
+ "note": "ids whose shelf page is OPEN to anyone; everything else shows IN THE VAULT. the same four as the strip rotation.",
+ "public": [
+  "core-151",
+  "core-152",
+  "core-153",
+  "core-154"
+ ]
+}
