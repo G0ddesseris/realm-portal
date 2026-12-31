@@ -67,7 +67,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=vault-index-2" />
+    <link rel="stylesheet" href="styles.css?v=vault-index-3" />
   </head>
   <body>
     <div class="ambient ambient--a" aria-hidden="true"></div>
@@ -123,6 +123,47 @@
 
         <a class="btn btn--primary" href="#tiers">ENTER THE REALM</a>
       </section>
+
+      <section class="strip" id="strip" aria-labelledby="strip-line">
+        <div class="strip__copy">
+          <p class="eyebrow">OPEN FILE // ROTATES EVERY 4 DAYS</p>
+          <h2 class="strip__line" id="strip-line">You came for one clip. There are 240+</h2>
+          <p class="strip__title">
+            <span class="live-dot"></span>
+            <span id="strip-title">Cold Deck</span>
+          </p>
+          <a class="btn btn--primary" href="#tiers">FROM $5</a>
+        </div>
+        <div class="strip__frame">
+          <video
+            id="strip-video"
+            class="strip__video"
+            controls
+            muted
+            loop
+            autoplay
+            playsinline
+            preload="metadata"
+          ></video>
+        </div>
+      </section>
+      <script>
+        (function () {
+          var ROTATE_DAYS = 4;
+          var FILES = [
+            { title: "Cold Deck", url: "https://media.therealmsofchaos.com/episodes/core/COLD_DECK_060.mp4" },
+            { title: "Cold Deck · Open", url: "https://media.therealmsofchaos.com/episodes/core/151_CD_EP01.mp4" },
+            { title: "Cold Deck · Watch", url: "https://media.therealmsofchaos.com/episodes/core/152_CD_EP02.mp4" },
+            { title: "Cold Deck · Cum", url: "https://media.therealmsofchaos.com/episodes/core/154_CD_EP03.mp4" }
+          ];
+          var slot = Math.floor(Date.now() / 86400000 / ROTATE_DAYS) % FILES.length;
+          var pick = FILES[slot];
+          var v = document.getElementById("strip-video");
+          var t = document.getElementById("strip-title");
+          if (v) { v.src = pick.url; }
+          if (t) { t.textContent = pick.title; }
+        })();
+      </script>
 
       <section class="sidewalk" id="access" aria-labelledby="sidewalk-title">
         <h2 id="sidewalk-title" class="section-title">FRICTIONLESS ACCESS</h2>
