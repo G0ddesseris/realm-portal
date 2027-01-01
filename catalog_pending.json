@@ -1,6 +1,34 @@
 {
- "_note": "rows uploaded to the CDN but NOT yet member-visible. append to vault_catalog.json on the release day, then push. keeps the held-back piece out of a future deploy.",
+ "_note": "rows uploaded to the CDN but NOT yet member-visible. the 16:00 America/Los_Angeles ticker (release_pending.py) appends any row whose `release` date is today or past, rebuilds the shelf, then commits and pushes. elite ids are zero-padded (088), core ids are not (157).",
  "pending": [
+  {
+   "id": "089",
+   "file_name": "089_WORSHIP_560_ELITE.mp4",
+   "title": "THE ETERNAL RETURN — Part 2 · WORSHIP",
+   "bytes": 443015269,
+   "cdn_url": "https://media.therealmsofchaos.com/episodes/elite/089_WORSHIP_560_ELITE.mp4",
+   "series_id": "ETERNAL_RETURN",
+   "series_name": "THE ETERNAL RETURN",
+   "series_ep": 2,
+   "series_status": "active",
+   "series_tier": "elite",
+   "release": "2027-01-06",
+   "reason": "THE ETERNAL RETURN — SRE 089 — part 2 of 3 · the room's first run · elite"
+  },
+  {
+   "id": "090",
+   "file_name": "090_FINISH_552_ELITE.mp4",
+   "title": "THE ETERNAL RETURN — Part 3 · FINISH",
+   "bytes": 308030015,
+   "cdn_url": "https://media.therealmsofchaos.com/episodes/elite/090_FINISH_552_ELITE.mp4",
+   "series_id": "ETERNAL_RETURN",
+   "series_name": "THE ETERNAL RETURN",
+   "series_ep": 3,
+   "series_status": "active",
+   "series_tier": "elite",
+   "release": "2027-01-08",
+   "reason": "THE ETERNAL RETURN — SRE 090 — part 3 of 3 · the room's first run · elite"
+  },
   {
    "id": 157,
    "file_name": "157_GOONROULETTE_V7_CHASTITY.mp4",
@@ -12,7 +40,7 @@
    "series_ep": 7,
    "series_status": "active",
    "series_tier": "core",
-   "release": "2027-01-01",
+   "release": "2027-01-03",
    "reason": "GOON ROULETTE V7 CHASTITY — flipbook roulette vol 3 — one per day, 16:00 ticker (3 of 4)"
   },
   {
@@ -26,7 +54,7 @@
    "series_ep": 8,
    "series_status": "active",
    "series_tier": "core",
-   "release": "2027-01-02",
+   "release": "2027-01-10",
    "reason": "GOON ROULETTE V8 COSPLAY TRANS — flipbook roulette vol 4 — one per day, 16:00 ticker (4 of 4)"
   }
  ]
