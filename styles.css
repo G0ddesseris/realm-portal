@@ -1239,3 +1239,9 @@ body.upsell-open {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---- the $150 door (ladder head) ---- */
+.ladder__head{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:16px}
+.ladder__head h2{margin-bottom:.6rem}
+.ladder__150{border-color:rgba(255,45,149,.55);background:rgba(255,45,149,.08);padding:.85rem 1.3rem;letter-spacing:.14em}
+.ladder__150:hover{background:var(--neon);border-color:var(--neon);color:#12000a}
