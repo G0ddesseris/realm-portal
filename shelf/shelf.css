@@ -59,6 +59,7 @@ h1{font-family:"Skull","Barlow Condensed",system-ui,sans-serif;font-size:clamp(1
 .pmeta{display:flex;flex-wrap:wrap;gap:8px 20px;color:var(--bone);opacity:.82;font-size:16px;letter-spacing:.08em;text-transform:uppercase;margin:12px 0 18px;font-family:"Barlow Condensed","Space Grotesk",system-ui,sans-serif;font-weight:600}
 .lock{margin:14px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:var(--radius);display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap;max-width:900px}
 .lock strong{font-family:"Barlow Condensed",system-ui,sans-serif;letter-spacing:.14em}
+.lock__hint{display:block;color:var(--muted);font-size:15px;letter-spacing:.04em;margin-top:3px}
 .navbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0 6px}
 .navbar--top{margin:16px 0 0}
 .navbar .sp{flex:1}
