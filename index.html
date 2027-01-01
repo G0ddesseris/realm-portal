@@ -135,7 +135,7 @@
       <section class="strip" id="strip" aria-labelledby="strip-line">
         <div class="strip__copy">
           <p class="eyebrow">OPEN FILE // NOW SHOWING</p>
-          <h2 class="strip__line" id="strip-line">You came for one clip. There are 240+</h2>
+          <h2 class="strip__line" id="strip-line">You came for one clip. There are <span data-total-count>242</span>+</h2>
           <p class="strip__title">
             <span class="live-dot"></span>
             <span id="strip-title">Cold Deck · Cum</span>
@@ -1147,6 +1147,10 @@
             renderList("core", catalog.core || []);
             renderList("elite", catalog.elite || []);
             setEliteCount((catalog.elite || []).length);
+            var totalCount = (catalog.core || []).length + (catalog.elite || []).length;
+            document.querySelectorAll("[data-total-count]").forEach(function (node) {
+              node.textContent = String(totalCount);
+            });
           })
           .catch(function () {
             Object.keys(rooms).forEach(function (tier) {
