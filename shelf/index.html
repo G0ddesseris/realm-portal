@@ -286,11 +286,11 @@
   q.addEventListener('input',apply);
   chips.forEach(function(ch){ch.addEventListener('click',function(){chips.forEach(function(x){x.classList.remove('on')});ch.classList.add('on');filter=ch.dataset.f;apply();});});
   apply();
-  // animate only the cards that are on screen
+  // animate only the cards that are on screen (grid AND the two latest strips)
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('inview',e.isIntersecting);});},{rootMargin:'220px'});
-    cards.forEach(function(c){io.observe(c);});
-  }else{cards.forEach(function(c){c.classList.add('inview');});}
+    [].slice.call(document.querySelectorAll('.card')).forEach(function(c){io.observe(c);});
+  }else{[].slice.call(document.querySelectorAll('.card')).forEach(function(c){c.classList.add('inview');});}
 })();
 </script>
 </body></html>
