@@ -18,8 +18,8 @@
   --line: rgba(255, 0, 127, 0.28);
   --radius: 22px;
   --shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
-  --font-header: "Suicide Squad", "Space Grotesk", system-ui, sans-serif;
-  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-header: "Suicide Squad", "Barlow Condensed", system-ui, sans-serif;
+  --font-display: "Barlow Condensed", "Space Grotesk", system-ui, sans-serif;
   --font-body: Inter, system-ui, sans-serif;
 }
 
@@ -1201,7 +1201,7 @@ body.upsell-open {
 
 .strip__line {
   margin: 0 0 0.9rem;
-  font-family: var(--font-display);
+  font-family: var(--font-header);
   font-size: clamp(1.5rem, 3.2vw, 2.6rem);
   line-height: 1.1;
   letter-spacing: -0.01em;
